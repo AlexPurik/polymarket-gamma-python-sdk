@@ -1,0 +1,37 @@
+speakeasyVersion: 1.761.9
+sources:
+    Markets API:
+        sourceNamespace: markets-api
+        sourceRevisionDigest: sha256:e9f3cc68a066a1941a8fc881a29a1f937fb166fb1f860ea14aafc8f20484bb13
+        sourceBlobDigest: sha256:764007e85b5ab386adee306b7224d695d1d862b45d9a93a3c398d1af6d83921a
+        tags:
+            - latest
+            - 1.0.0
+targets:
+    polymarket-gamma:
+        source: Markets API
+        sourceNamespace: markets-api
+        sourceRevisionDigest: sha256:e9f3cc68a066a1941a8fc881a29a1f937fb166fb1f860ea14aafc8f20484bb13
+        sourceBlobDigest: sha256:764007e85b5ab386adee306b7224d695d1d862b45d9a93a3c398d1af6d83921a
+        codeSamplesNamespace: markets-api-python-code-samples
+        codeSamplesRevisionDigest: sha256:804c015ef8e2bcead15f48acfa68e2cf11b032476087227f4e79c0edbee0c97c
+workflow:
+    workflowVersion: 1.0.0
+    speakeasyVersion: latest
+    sources:
+        Markets API:
+            inputs:
+                - location: https://docs.polymarket.com/api-spec/gamma-openapi.yaml
+            output: .speakeasy/out.openapi.yaml
+            registry:
+                location: registry.speakeasyapi.dev/purevenue/my-workspace/markets-api
+    targets:
+        polymarket-gamma:
+            target: python
+            source: Markets API
+            codeSamples:
+                registry:
+                    location: registry.speakeasyapi.dev/purevenue/my-workspace/markets-api-python-code-samples
+                labelOverride:
+                    fixedValue: Python (SDK)
+                blocking: false

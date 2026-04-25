@@ -1,0 +1,1224 @@
+lockVersion: 2.0.0
+id: 20fe8e66-fb6f-44f6-8fc0-4f9a257b14b1
+management:
+  docChecksum: ea888363160b282d7ed587b82b6838c1
+  docVersion: 1.0.0
+  speakeasyVersion: 1.761.9
+  generationVersion: 2.881.4
+  releaseVersion: 0.0.1
+  configChecksum: 07c6e0657574bde6c5472a48bfbe52d3
+persistentEdits:
+  generation_id: 4ecbfd74-333c-432c-8e2f-703f9939a752
+  pristine_commit_hash: d67789ddfecb4ab4ca202081ca00faaf070f9bdd
+  pristine_tree_hash: e388d262bf18f69d055225ace5b5369ff07e6746
+features:
+  python:
+    additionalDependencies: 1.0.0
+    constsAndDefaults: 1.0.7
+    core: 6.0.21
+    defaultEnabledRetries: 0.2.0
+    devContainers: 3.0.0
+    enumUnions: 0.1.1
+    envVarSecurityUsage: 0.3.2
+    flatRequests: 1.0.1
+    flattening: 3.1.1
+    globalSecurityCallbacks: 1.0.0
+    globalServerURLs: 3.2.1
+    methodArguments: 1.0.2
+    nullables: 1.0.2
+    responseFormat: 1.1.0
+    retries: 3.0.5
+    sdkHooks: 1.2.1
+trackedFiles:
+  .devcontainer/README.md:
+    id: b170c0f184ac
+    last_write_checksum: sha1:3c63dfd4dcea8df0d4add09e975a6887e6da4aab
+    pristine_git_object: 396929ab2e57cf09dd25ec83bd4496f733b95701
+  .devcontainer/devcontainer.json:
+    id: b34062a34eb1
+    last_write_checksum: sha1:94309e8c8eab5ab063986bf625f513a59825e947
+    pristine_git_object: 75edff51e68d2934c825764459ba3071044ce2ab
+  .devcontainer/setup.sh:
+    id: 5f1dfbfeb8eb
+    last_write_checksum: sha1:234faaf21a8a7028346590d1eb3fac0429f4991c
+    pristine_git_object: b39c28c38cf46135982ab5576b4723ea777bf510
+  .gitattributes:
+    id: 24139dae6567
+    last_write_checksum: sha1:53134de3ada576f37c22276901e1b5b6d85cd2da
+    pristine_git_object: 4d75d59008e4d8609876d263419a9dc56c8d6f3a
+  .vscode/settings.json:
+    id: 89aa447020cd
+    last_write_checksum: sha1:f84632c81029fcdda8c3b0c768d02b836fc80526
+    pristine_git_object: 8d79f0abb72526f1fb34a4c03e5bba612c6ba2ae
+  USAGE.md:
+    id: 3aed33ce6e6f
+    last_write_checksum: sha1:9959c6bfdddb17c609ac7c49a930a5ff17ab6f5d
+    pristine_git_object: fea365cd9bec77c6df42ff6c5ecc44ba33b2d30a
+  docs/errors/internalerror.md:
+    id: 088d70751e31
+    last_write_checksum: sha1:be7ed618ed8844c91fcc4b56ca837ffa1356c92a
+    pristine_git_object: 9710470e3adeb3505b489e400d33bcce2e5f593c
+  docs/errors/publicprofileerror.md:
+    id: b23778f023bc
+    last_write_checksum: sha1:3a2b35c5578d7e1f3bbbbc9235aa908b189301a0
+    pristine_git_object: 3efcfd1d28d01b7dd5643556d5621c0fb2cb7e1e
+  docs/errors/serviceunavailableerror.md:
+    id: 393547dee8cf
+    last_write_checksum: sha1:db809367f135bc60ef390a6eb61cf7329b66939a
+    pristine_git_object: 7aeb20e17ed80df9892f58ae2e9b8015985d2138
+  docs/errors/validationerror.md:
+    id: dd3c963b83ec
+    last_write_checksum: sha1:faa20819f97ed94314311161f01a657dcde46c9e
+    pristine_git_object: 17a1130631fa4fc6c328638bc6dd256cbd094898
+  docs/models/category.md:
+    id: 61e7fe02a3f6
+    last_write_checksum: sha1:830c428aaa2fa14c9684ba277996af72db6b7836
+    pristine_git_object: f5011cff5d1749751a94baec421e9b88bec10598
+  docs/models/chat.md:
+    id: 7e034062963b
+    last_write_checksum: sha1:358c7bf7b61cb7c38aeb92125717424ea1983637
+    pristine_git_object: aa3e9c6fb86c75b63355bf0b588a9398ad8d4fd4
+  docs/models/collection.md:
+    id: 33e46ebd8c53
+    last_write_checksum: sha1:bcd62a7938b140aa6e9d8d6e012a515b77cae26f
+    pristine_git_object: dbbeefdca777de0641a5946a33ae912d5f00f1fe
+  docs/models/comment.md:
+    id: 1f0726df805d
+    last_write_checksum: sha1:0ecfa361a1853bdb46187a72a7f5170890b8f600
+    pristine_git_object: 15b248f5bb396921bdb3aec41a1816f8d3be0b8a
+  docs/models/commentposition.md:
+    id: 9ec016765873
+    last_write_checksum: sha1:c28ba2470519eed1bf0533f177a176306f201e3d
+    pristine_git_object: 710c8c690da153c41395c7c4be90f2d8631b2040
+  docs/models/commentprofile.md:
+    id: 67d5d6dbdf00
+    last_write_checksum: sha1:3b01d122db8f93eccad2787e305e425a77156f4e
+    pristine_git_object: 524255ab357fa580a0110ab9d05eba06c7cfabaa
+  docs/models/count.md:
+    id: f9bfe807ab12
+    last_write_checksum: sha1:abcd43bc7c3174c87d3257417382aaef62922bd7
+    pristine_git_object: fedcf3cbbe0f03d447840caabaa005b88b857093
+  docs/models/event.md:
+    id: 311c22a8574a
+    last_write_checksum: sha1:f9eb3e4de2e7b7872af25d68b5814dcffe0787d8
+    pristine_git_object: 084d3b55a7c59b65a7894e9be61c06ea6b9cfa18
+  docs/models/eventcreator.md:
+    id: 0d97d69bf650
+    last_write_checksum: sha1:8408ecaea48e03001ec4ebdad8bd8d9bbc05475b
+    pristine_git_object: faf1c3132f3c8085fea4ca45d40a29c06f27198c
+  docs/models/eventspagination.md:
+    id: 483fd89e95fb
+    last_write_checksum: sha1:f3c372e293db341c7362a43a5a25650eb66219f0
+    pristine_git_object: 2e96c2ac101414585925a3614f0fa2b7caad7206
+  docs/models/eventtweetcount.md:
+    id: 7bdbe2262cf1
+    last_write_checksum: sha1:2dd143a07419fbfd4f757ff7147c6b64a10c7e51
+    pristine_git_object: f28c02f5d66141306e110b96b4b1462a6c020514
+  docs/models/feeschedule.md:
+    id: f08a38094349
+    last_write_checksum: sha1:ae44a058ccebbfee0b528c066a8648b1f4238822
+    pristine_git_object: fc46261fec97fc2969b15b3ed0623809da694a31
+  docs/models/getcommentsbyidrequest.md:
+    id: 0415b3c34449
+    last_write_checksum: sha1:1bd9799b4c1bfd8e63c743d8fa1fab56266fb888
+    pristine_git_object: 87bbde4cccf525c7f5b4a2e9fa9c1f95cacd3b2b
+  docs/models/getcommentsbyuseraddressrequest.md:
+    id: 94748edd207a
+    last_write_checksum: sha1:cbf94e0c7055d0b6865dc41bca3cb753afae218d
+    pristine_git_object: ca46355a00becbae70e47d8d99d457c0bb6aaa09
+  docs/models/geteventbyslugrequest.md:
+    id: 983ff7a4a100
+    last_write_checksum: sha1:0769a5e2f4fd85ac2fee4cd66e11c56baefd0cf4
+    pristine_git_object: 85bdfead3784bda966305679d9e59faa0325a85b
+  docs/models/geteventcommentscountrequest.md:
+    id: 7286ff9a43e7
+    last_write_checksum: sha1:b3d81af99b2c933308894ceb36a3bb813a89ec4f
+    pristine_git_object: 5ea0de6061abb7caaaee92461c53ab02dd904172
+  docs/models/geteventcreatorrequest.md:
+    id: 866da8f207ce
+    last_write_checksum: sha1:17acdeef01dbb1991102276c9aeddf89dc767a99
+    pristine_git_object: 4c2ac35ddd652e1b4b734da9a3b62ae84154e177
+  docs/models/geteventrequest.md:
+    id: e4729450786a
+    last_write_checksum: sha1:94625cf49ab0def3d95b9a45c6d04704be0f2b83
+    pristine_git_object: f7e6a9395256d472321f878b5d5880528d91ce68
+  docs/models/geteventtagsrequest.md:
+    id: d98895a93c4a
+    last_write_checksum: sha1:2762c7c07cb182b730521ec609b7543309ed2e25
+    pristine_git_object: b7fe1e51e9a985628d06fa61bf6b60b05b0fa848
+  docs/models/geteventtweetcountrequest.md:
+    id: aa322fb768b9
+    last_write_checksum: sha1:c7ffbe38d401cbb573d314ab11f6dbcea2238ed0
+    pristine_git_object: 13cbf5bce0e897e9ed2539b5589ef109be181689
+  docs/models/getmarketbyslugrequest.md:
+    id: 4017da2eca97
+    last_write_checksum: sha1:c97e2c2c14b5f3b366e278b3ecfb6248e27fc1ff
+    pristine_git_object: 3aa4edaf8b0b10f50e3ee6139f5ff93e6493e0f1
+  docs/models/getmarketdescriptionrequest.md:
+    id: 5ce1cbdba546
+    last_write_checksum: sha1:fa58b2b59b1e0986f016cfbd09458ef26ff1d6ba
+    pristine_git_object: 835e5e20e71ca27f0ef441d511ed213858895a44
+  docs/models/getmarketrequest.md:
+    id: 8256047bf626
+    last_write_checksum: sha1:0e87bf62a7314791bb8a6b6e566d42a249655e77
+    pristine_git_object: 9ec8708ad768be91a2eeec884b35ef7ef26f6b6f
+  docs/models/getmarkettagsrequest.md:
+    id: d276bcbc3a11
+    last_write_checksum: sha1:aa79b2b0827d741cd369bf2908ae60eae6568f38
+    pristine_git_object: 57c22e30a3fa7b11977d5b5e4d9c9f923e841d25
+  docs/models/getpublicprofilebyuseraddressrequest.md:
+    id: dad8ddd01ac0
+    last_write_checksum: sha1:d42d9157f0706de2ab9eb518a7f739b43be08760
+    pristine_git_object: 06984a27aecac49be79f8ed7ffe58d650269088b
+  docs/models/getpublicprofilerequest.md:
+    id: b66a5e35b285
+    last_write_checksum: sha1:ae21c91b55467681b6df5a98919eaee3f2aa32b8
+    pristine_git_object: 7a1db98545bee2746471b6d7d5e78bcb6172bc8c
+  docs/models/getrelatedtagsbyidrequest.md:
+    id: ca4d28ad24ae
+    last_write_checksum: sha1:ab8dfa55dca6c23314ca52b7fc53bc0565fd1b72
+    pristine_git_object: 005299fa48660a06c30cf3f8496e6880baf25def
+  docs/models/getrelatedtagsbyidstatus.md:
+    id: 72dcdba50df6
+    last_write_checksum: sha1:0c788c6b7a5ff917feebe00e84a39ef9da8bbd03
+    pristine_git_object: 7ac3c6573a51edc0e84f89192172eda8d201b764
+  docs/models/getrelatedtagsbyslugrequest.md:
+    id: 502673d43b27
+    last_write_checksum: sha1:f8ca5a6ddcef0945fff3fe2ae9282f2eb781704d
+    pristine_git_object: 9672fedf749e39369ffa828171bbcd4f709ba5f0
+  docs/models/getrelatedtagsbyslugstatus.md:
+    id: ba52316f7039
+    last_write_checksum: sha1:3a65ab805acecf545b5e313af50f0f68c02c2cc0
+    pristine_git_object: 9fbac90b896e024f48eec869f8227be73a74519f
+  docs/models/getseriescommentscountrequest.md:
+    id: 11197e6b0cb3
+    last_write_checksum: sha1:a7d447c6fe376cf58b649bbcbc9c0925f933ad17
+    pristine_git_object: 560b61f3433086dfa31c6d145bb0e0f737ab41e2
+  docs/models/getseriesrequest.md:
+    id: 454d71d4fbc0
+    last_write_checksum: sha1:ba5875fd74de3df13c18a32a749eb870f3541e43
+    pristine_git_object: 6328a542c61b29ce7c744058f89ef973ec35c750
+  docs/models/getseriessummarybyidrequest.md:
+    id: ea9717bed063
+    last_write_checksum: sha1:fc4657b0c4ded6f505a6b642bf16635c9679f868
+    pristine_git_object: e2e0b4b078d27ad7f8b0e417082f45e243e140e0
+  docs/models/getseriessummarybyslugrequest.md:
+    id: a4481a058a76
+    last_write_checksum: sha1:957a5646fc5d29f57440a1009791d948669679d8
+    pristine_git_object: 5d4e25286082df7da94b3cc82a55a7cd02fe6f48
+  docs/models/gettagbyslugrequest.md:
+    id: 816e0a130407
+    last_write_checksum: sha1:4f3b0cdc6a6128d1b7b130e843ba681fde3af973
+    pristine_git_object: 4a843dc2c94aeedb7b8cff52d9d42efd26eb861e
+  docs/models/gettagrequest.md:
+    id: f7990e012e8d
+    last_write_checksum: sha1:92a133bf20e15c7afb5aff385a1678ef8e7fa702
+    pristine_git_object: 159da63f52930fe6afef666ae43c75d67c4518a3
+  docs/models/gettagsrelatedtoatagbyidrequest.md:
+    id: 80aee44ca13a
+    last_write_checksum: sha1:f781add39a4bb5025b9099d77063f821597c3626
+    pristine_git_object: 85c1dcd09f67691737b3b5edf1b61000bcf235c1
+  docs/models/gettagsrelatedtoatagbyidstatus.md:
+    id: d2124a1d7e48
+    last_write_checksum: sha1:6b96f3745196aca6fb1c937b6f1f98005e4656d8
+    pristine_git_object: 8ac1b43d8ab7bd5fd22844320937140234e8d14e
+  docs/models/gettagsrelatedtoatagbyslugrequest.md:
+    id: eff66b194dd1
+    last_write_checksum: sha1:6ab994740d8110b791d0af64de9e4bebe32074da
+    pristine_git_object: 2bb4ed217b17b6655a9df19712ec6831d6b3d4b0
+  docs/models/gettagsrelatedtoatagbyslugstatus.md:
+    id: 4aef549d171b
+    last_write_checksum: sha1:91fa1040a658938ac3d0f6a5c5671475872bf9e3
+    pristine_git_object: bae400e584f98cf23518c91243117a6d904bd4b1
+  docs/models/getteamrequest.md:
+    id: 83ff2c245e1c
+    last_write_checksum: sha1:37beec9f194fdad82150e5a6b324abedd708f2eb
+    pristine_git_object: f844761a91a960369dd53887fc07dcbc7e327ca2
+  docs/models/imageoptimization.md:
+    id: 837ad090d885
+    last_write_checksum: sha1:6168dd0ded24238b52992c78f7052766fe5425db
+    pristine_git_object: 6b892ace9ae158aade73ff4888518d574f9bcb9f
+  docs/models/keyseteventsresponse.md:
+    id: d44ccbc4dd26
+    last_write_checksum: sha1:1fe52c94511b79d176999876cb82a7f4ab1cc752
+    pristine_git_object: 01288809fd632d7b4260930e4ca37b22b9145d09
+  docs/models/keysetmarketsresponse.md:
+    id: 1b266f8b2dff
+    last_write_checksum: sha1:ae5c3fddee24bbb93233305d1e64ed61a60691ab
+    pristine_git_object: 13426a7a6f1b7b5cb01cd7da3f1a146aeb69e7ed
+  docs/models/listcommentsrequest.md:
+    id: 9a216e860f11
+    last_write_checksum: sha1:49f5ea876b3f76f5b4e90fbd701155be70800a9a
+    pristine_git_object: 943bf3e2a61da9ffb59372d2e5c56c23769511bb
+  docs/models/listeventcreatorsrequest.md:
+    id: ccb18055fa43
+    last_write_checksum: sha1:f3a2e860ccfc35bbe4b3840fa537eb9d80df6754
+    pristine_git_object: 868de3e323603b9975213039da9c2e41a6e9948c
+  docs/models/listeventskeysetrequest.md:
+    id: cb0f140f33ba
+    last_write_checksum: sha1:b4b09ea684d82faebb4c0b5fdf6365ec68a1aa52
+    pristine_git_object: 5af13b1ff274d44409d49ff4a4653a22e009004f
+  docs/models/listeventspaginationrequest.md:
+    id: 0a567c1c24fb
+    last_write_checksum: sha1:dfad59cff8e992bcff15aed6a648ace0119ea386
+    pristine_git_object: 0b67e355eb26c12bc47440b565ec138fa3f2d30e
+  docs/models/listeventsrequest.md:
+    id: 176d9b992537
+    last_write_checksum: sha1:f6398233f6a3cbe27e79774485eb9ba0037c672b
+    pristine_git_object: 6b18cfa6dccab6788f451ab59a449d7f015d48e2
+  docs/models/listmarketskeysetrequest.md:
+    id: 083f4071ac27
+    last_write_checksum: sha1:31ecebd7884ef62b0126e4a3c890ff0bc6def077
+    pristine_git_object: 28491266579147afda90a9d3334111c06b8ddd87
+  docs/models/listmarketsrequest.md:
+    id: "858069177296"
+    last_write_checksum: sha1:fda369682a108ff5e0762554100dde635c12839f
+    pristine_git_object: e8eeca24fd7f0a66dcf59dceea715f817bb24e25
+  docs/models/listseriesrequest.md:
+    id: f5d2066a1ae7
+    last_write_checksum: sha1:3d3cb67fd02bd162d4835e496fc0d50e0d5f7cfe
+    pristine_git_object: f4ac3f836f3ce332ba1e807458b708022487819c
+  docs/models/listsporteventsresultsrequest.md:
+    id: 28ec45396e3b
+    last_write_checksum: sha1:78b00aab69da7a1e6d1459ded0bbc551a2bd0327
+    pristine_git_object: d346836d1cfc0ff0c520583c46404e01e8ef5f56
+  docs/models/listtagsrequest.md:
+    id: f25cdc0e3fab
+    last_write_checksum: sha1:f181b26cd708a9c595e4a2a51ebfe5fec56f0f20
+    pristine_git_object: 51bf78ed06a23714bfe8f84472e1475a3fb90f5b
+  docs/models/listteamsrequest.md:
+    id: 7ed5dc816d11
+    last_write_checksum: sha1:a04f7f8f7aaa85914895434963d820657f0b822e
+    pristine_git_object: 396dc7bb19980e17e600b44fe9d8452b2c602b37
+  docs/models/market.md:
+    id: 0a877a49c7ef
+    last_write_checksum: sha1:a69bf95eaff5896aa3294e96125b6a4280dedfe4
+    pristine_git_object: d77b51097ff985c69c4a5643a2f3a1e73a3cc7c7
+  docs/models/marketdescription.md:
+    id: 7c911c8a9a29
+    last_write_checksum: sha1:63f59e399750a5c8352cadd65857875b1fa5b5cc
+    pristine_git_object: 53b97de846b6f72882b976374f205d39c54c6099
+  docs/models/marketsinformationbody.md:
+    id: b674822f56af
+    last_write_checksum: sha1:17dec13dd1e6fcfa8c27918f2c302901de70ffec
+    pristine_git_object: eccb0e708465205aff69be53f65983b34b618375
+  docs/models/pagination.md:
+    id: a9ff902f6a16
+    last_write_checksum: sha1:795b49abde5597f50a47b3a87c2286dd08371146
+    pristine_git_object: 752e7df3f93151fe740f07f70d3f87d2564e04da
+  docs/models/parententitytype.md:
+    id: 32d1064fe121
+    last_write_checksum: sha1:24068d6d671af79e437b875169c563edd7afeeea
+    pristine_git_object: 941ff20337bc80fa5db436229c8507b69ccb1f75
+  docs/models/profile.md:
+    id: 1ad502ec734e
+    last_write_checksum: sha1:ed27bb98cf96820a4ab6f344f5cafd3c3284074b
+    pristine_git_object: 665dc474ac1cff393e3afcfd47cb2a0c0d3a5a45
+  docs/models/publicprofileresponse.md:
+    id: 228c9752f0ba
+    last_write_checksum: sha1:00f0d9c5811fe23cd69caeb046ee27f6a0142d8e
+    pristine_git_object: ae0ce4744ee88dc60330e765ee5bde7b938c2ffd
+  docs/models/publicprofileuser.md:
+    id: fbdc4cb014c9
+    last_write_checksum: sha1:ebb54256f5290df4ac01a9839ffbfb4fa4474a3b
+    pristine_git_object: 5e376aeeee55404d55a7107364bf282b8b9f81a5
+  docs/models/publicsearchrequest.md:
+    id: 48513086808c
+    last_write_checksum: sha1:ebc036855432efd3723dd3a1a209656509a408eb
+    pristine_git_object: 8b81ad99aed4dfd88a3670ff342ea02d5c563440
+  docs/models/reaction.md:
+    id: 2e98084a9945
+    last_write_checksum: sha1:0364d2a6abe2972c91a82e9f835717537ec7752c
+    pristine_git_object: f5465137b060f14876cb03a0873f662f8d460089
+  docs/models/relatedtag.md:
+    id: f86864bdb581
+    last_write_checksum: sha1:24600152d0bfbe3ed760e88d495ab7b9d400ef95
+    pristine_git_object: 010b307533ceb9900b02fd89c0a24dd0c110f64c
+  docs/models/search.md:
+    id: 4d3f7880919b
+    last_write_checksum: sha1:3d0e7a0b4fc9578de2cac34c0d06aac60f517153
+    pristine_git_object: 10a0c8e318217a986c56f7eaab350d7cc7d7879d
+  docs/models/searchtag.md:
+    id: 6afd17c8419c
+    last_write_checksum: sha1:35bb6b9af4f2b5a65edde85e00e142961cf8e37c
+    pristine_git_object: 6801a245218143824b6d21d4b3e2df9e968e42b7
+  docs/models/series.md:
+    id: 73f8d61ca571
+    last_write_checksum: sha1:e21659c4a92bcfe76673073dd34b5a55922cb49b
+    pristine_git_object: 4cec6112f909881446c69928497bb433eb73258b
+  docs/models/seriessummary.md:
+    id: 40d8944cc065
+    last_write_checksum: sha1:56cdd728e940c8b81e233a7a7dea66a8a5d37428
+    pristine_git_object: 07a7d8c0fed4cbeae27cd6e666badccfd6a12115
+  docs/models/sportsmarkettypesresponse.md:
+    id: c3be4c3f9602
+    last_write_checksum: sha1:2c08c2fd87f8867e869f188f35160aa0d9a48347
+    pristine_git_object: bc227d6dcd2d079d6656a31c70bdf551e2a17171
+  docs/models/sportsmetadata.md:
+    id: 61bcf2ec9359
+    last_write_checksum: sha1:d73f6aadc543eb3cd8c01fa97f7f9b3662be460c
+    pristine_git_object: 4c68add99498f5067d3879f0954c812413f0d2f3
+  docs/models/tag.md:
+    id: 90f069a60928
+    last_write_checksum: sha1:0985801de92ddcc60ecc7773e5d0f4b7619c39e6
+    pristine_git_object: 304ce341cf62c0e214f5dac20718c44772a511cc
+  docs/models/team.md:
+    id: 5f3e94821ac7
+    last_write_checksum: sha1:002548d74c86892550c23c3534e34485606b4e54
+    pristine_git_object: 9a6442f698091e65c05adb7f942f28023fda7dfe
+  docs/models/template.md:
+    id: 52aa41ef1379
+    last_write_checksum: sha1:d145cfccc41e6df10fb6c6f8508c91335b38d053
+    pristine_git_object: 89fd137069d3c9e7fbbbecb0fa32cff186ed8099
+  docs/models/utils/retryconfig.md:
+    id: 4343ac43161c
+    last_write_checksum: sha1:562c0f21e308ad10c27f85f75704c15592c6929d
+    pristine_git_object: 69dd549ec7f5f885101d08dd502e25748183aebf
+  docs/sdks/comments/README.md:
+    id: f0299b1cdc19
+    last_write_checksum: sha1:cdce5d0d43be79d79e24e1e543daa5a186d9a545
+    pristine_git_object: e0823b0e51370a52e8b1005779f79baebfe3c91a
+  docs/sdks/events/README.md:
+    id: cf45a4390b9b
+    last_write_checksum: sha1:4181c5e78b19d67733755b7b554d47a6df0131db
+    pristine_git_object: fc5a6e405d2c1c40c13471e52a76304c82d2e35f
+  docs/sdks/gammastatus/README.md:
+    id: fd7ebc9f86b2
+    last_write_checksum: sha1:d335e7d4f65c4a6e71c9a96d2cecd55e04505c4f
+    pristine_git_object: 650167e1834bf6ee90eb1521e2c6e77f9cb52964
+  docs/sdks/markets/README.md:
+    id: 885730cf5426
+    last_write_checksum: sha1:7dd9f57e1e732a4ba6f0f9028a9a8258982bbfcc
+    pristine_git_object: d13377a5b17ba4b3c147385e2b92fc842adbef45
+  docs/sdks/profiles/README.md:
+    id: 4079393d33e5
+    last_write_checksum: sha1:e3d5a31ff6976bf42522518581874546f2dfad8e
+    pristine_git_object: 158579c3dcf5288117f5daa69cc367e6aebf44fb
+  docs/sdks/searchsdk/README.md:
+    id: 9569d7485314
+    last_write_checksum: sha1:3ed8470e26c05ca4888aa79125b123fa559ab88b
+    pristine_git_object: c95066a2f6cc35df68681cf86fa30b05940b07ec
+  docs/sdks/seriessdk/README.md:
+    id: 677f6ab24b65
+    last_write_checksum: sha1:8ed0dc30590a11fae8ebfc3988bd774b8b2251e3
+    pristine_git_object: ec32c7212ee56b1a76204c2a2dbdd2208fb12725
+  docs/sdks/sports/README.md:
+    id: 1381c6a00b5e
+    last_write_checksum: sha1:4a6266627ff370f946959c6f4a5a1509bf24ca76
+    pristine_git_object: 48235caf51b3209e25bebc3003316f3d84ba4a2d
+  docs/sdks/tags/README.md:
+    id: 971f8a95d807
+    last_write_checksum: sha1:310150b5cccbade5e24bfb4a35e69e910dea95d7
+    pristine_git_object: 715b8d10f01c7cae7405ab1e066b57523b0b9397
+  py.typed:
+    id: 258c3ed47ae4
+    last_write_checksum: sha1:8efc425ffe830805ffcc0f3055871bdcdc542c60
+    pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
+  pylintrc:
+    id: 7ce8b9f946e6
+    last_write_checksum: sha1:4f61b59d03b73157d91bc62f8d6cca370bccd35e
+    pristine_git_object: 0a6f0dca9a53a263b89e062983071d9f1696cfd4
+  pyproject.toml:
+    id: 5d07e7d72637
+    last_write_checksum: sha1:46ed12ac8028d9c7c75b9d6042ea73696c15f9c8
+    pristine_git_object: 72c44db9cb0c9e2f743304f7eea313092fa8488c
+  scripts/publish.sh:
+    id: fe273b08f514
+    last_write_checksum: sha1:adc9b741c12ad1591ab4870eabe20f0d0a86cd1a
+    pristine_git_object: ef28dc10c60d7d6a4bac0c6a1e9caba36b471861
+  src/polymarket_gamma/__init__.py:
+    id: 70426c30ec1e
+    last_write_checksum: sha1:da077c0bdfcef64a4a5aea91a17292f72fa2b088
+    pristine_git_object: 833c68cd526fe34aab2b7e7c45f974f7f4b9e120
+  src/polymarket_gamma/_hooks/__init__.py:
+    id: 5d22ee1d3c4d
+    last_write_checksum: sha1:45a380490e968d8d95994dd97554ac60eeb6ae60
+    pristine_git_object: e763be4b171bbcf9c16caeaf381f8c92ce8d8e6e
+  src/polymarket_gamma/_hooks/sdkhooks.py:
+    id: 1873a7bc1f1e
+    last_write_checksum: sha1:068ff7c10678fda1142d710a6c3f8837281efef7
+    pristine_git_object: 04920534ff7231e65ec58e70bcb42f741dfd4336
+  src/polymarket_gamma/_hooks/types.py:
+    id: a8427d7ce5fa
+    last_write_checksum: sha1:ea06338f94812009e29dc6bb066e91c05323e62e
+    pristine_git_object: 4674e4158add7a3adfc9357af5623e80bdfc8355
+  src/polymarket_gamma/_version.py:
+    id: fa99dbd2eab7
+    last_write_checksum: sha1:0a01819f0114a0354a185ddc77b40f21ecbb31e0
+    pristine_git_object: 8ab32a0a4671676ca38d87c6ac3a4295bfc65fc3
+  src/polymarket_gamma/basesdk.py:
+    id: 3a8d54fbf627
+    last_write_checksum: sha1:7a4f13f717a4c8240b95a060b9ef608889358fbe
+    pristine_git_object: 3664589f0329b831e526169a91d815733bb642a7
+  src/polymarket_gamma/comments.py:
+    id: fc6c937333d9
+    last_write_checksum: sha1:e31609e9dfd2681c032ddd4c65ecf818710c2126
+    pristine_git_object: 020ad8fe206b864e2f21a8b8f49fd37d22b91179
+  src/polymarket_gamma/errors/__init__.py:
+    id: 691270390dbc
+    last_write_checksum: sha1:5eb5a3284003b761873e592fa5e9f9653f627633
+    pristine_git_object: e355f6fdf699949a14502c44dc96c159444ace2f
+  src/polymarket_gamma/errors/internalerror.py:
+    id: 444200763ecf
+    last_write_checksum: sha1:476836429ddbd9cf0d818ae3520d879cb1782094
+    pristine_git_object: eeda7d199bfad64a16bf3887297455cda9d59587
+  src/polymarket_gamma/errors/no_response_error.py:
+    id: d8ed30c758a2
+    last_write_checksum: sha1:7f326424a7d5ae1bcd5c89a0d6b3dbda9138942f
+    pristine_git_object: 1deab64bc43e1e65bf3c412d326a4032ce342366
+  src/polymarket_gamma/errors/polymarketgammadefaulterror.py:
+    id: e459808b6621
+    last_write_checksum: sha1:9c8d1107e9b2a6838ba28c53b90a8b37d012b29d
+    pristine_git_object: fdc4934dd64c65e7274b4b9b58349047310efd31
+  src/polymarket_gamma/errors/polymarketgammaerror.py:
+    id: fd0a74097458
+    last_write_checksum: sha1:82d50605aed3864fe95458bd25a1946b12be0990
+    pristine_git_object: 2ee05934daa569fb44ddfa029924559b1f8d2fc5
+  src/polymarket_gamma/errors/publicprofileerror.py:
+    id: 6af27cd53e98
+    last_write_checksum: sha1:b9ff007e8f2a3304ca560109e3704cc02e6571c3
+    pristine_git_object: 51f26ec6b48c6a70dae908c6ed8511f6043f24d5
+  src/polymarket_gamma/errors/responsevalidationerror.py:
+    id: 7adb825960f0
+    last_write_checksum: sha1:af07a2135948b77c0e7ddbd432c5491c4e0fa328
+    pristine_git_object: ab2d9d33311731342aae36c725a6af5fd9e7f766
+  src/polymarket_gamma/errors/serviceunavailableerror.py:
+    id: 0d4572253efe
+    last_write_checksum: sha1:42a7b8a19ced2997a4e1a37d4fabad3cc28f1682
+    pristine_git_object: 24010fcceb82b1999f4c270214bdb333dde95eb0
+  src/polymarket_gamma/errors/validationerror.py:
+    id: 67c191b95e1e
+    last_write_checksum: sha1:995831ca9ebe2818d55d98651a1cf6b98bf74ff4
+    pristine_git_object: d950d3f9302c4676004aacc6960084a4561b2562
+  src/polymarket_gamma/events.py:
+    id: 176950a3c067
+    last_write_checksum: sha1:00efb94d003ffa8348887462e0a620c375b3ecab
+    pristine_git_object: ad238fde2e77e7e67212fcd3f1518a1a44d8aa62
+  src/polymarket_gamma/gamma_status.py:
+    id: 3b0eb1add39a
+    last_write_checksum: sha1:134caee4b3f15b65f9d7d4d722b5dd963a91af0f
+    pristine_git_object: 82dcbbcdfe2cac53ac608a4fc2f5e3c2eb7a80d9
+  src/polymarket_gamma/httpclient.py:
+    id: 77055c4e1d5c
+    last_write_checksum: sha1:5e55338d6ee9f01ab648cad4380201a8a3da7dd7
+    pristine_git_object: 89560b566073785535643e694c112bedbd3db13d
+  src/polymarket_gamma/markets.py:
+    id: 21b44f46bd2d
+    last_write_checksum: sha1:abb8a5524568c9e5dab58a4bf8ac1795191b0cdf
+    pristine_git_object: b6f42d271c99c02ce0365354c22f1a69033ef08d
+  src/polymarket_gamma/models/__init__.py:
+    id: 943c83b8e0e8
+    last_write_checksum: sha1:468488e712bd4e494293edb369e4ebded3067133
+    pristine_git_object: 68221a3d17b7878f9044249c317e456ae1c5abcc
+  src/polymarket_gamma/models/category.py:
+    id: 30e00e8f0c3a
+    last_write_checksum: sha1:d127cc506ac1f9f3f1e3184017e5ce6753a263eb
+    pristine_git_object: 90df4d45bb9a90a637c4a05812de2f5c5ec78af5
+  src/polymarket_gamma/models/chat.py:
+    id: 643b31e97e47
+    last_write_checksum: sha1:829cc236cadb41f343a2043e348d668eae41972e
+    pristine_git_object: f0a7e31bba5f097f55a8d4d5a201c6409bd4a936
+  src/polymarket_gamma/models/collection.py:
+    id: a930d227c9f8
+    last_write_checksum: sha1:614501d62d6b98ed52017c86359e733f44e198b2
+    pristine_git_object: b8019175d8b177ac9a580ee1d70fedb2fb42413b
+  src/polymarket_gamma/models/comment.py:
+    id: 5b3be19685c3
+    last_write_checksum: sha1:69e9f4daed6e5845bda5f13a7f9d54e799ea5e52
+    pristine_git_object: ca1ef26d6d6f0717c2d56f8d26ab06f3d3091fe2
+  src/polymarket_gamma/models/commentposition.py:
+    id: ec1824d5e4cb
+    last_write_checksum: sha1:2fe7902a86ab6c56c8d5aa920a0fe99ac9ca14c7
+    pristine_git_object: d2aa2e15c8b45cbb83459aecaca2c0efc437b38c
+  src/polymarket_gamma/models/commentprofile.py:
+    id: 7f458acf1987
+    last_write_checksum: sha1:e753fa4d8f5b83fe1276a3499b7517700cbae0f7
+    pristine_git_object: 8dee94dbb250d9708cc5069402c5cb3427648826
+  src/polymarket_gamma/models/count.py:
+    id: 6dbd07b19414
+    last_write_checksum: sha1:a6eb572e170a9be39c7cb1c4f7337cc1dc0632fe
+    pristine_git_object: a53bb3338f7eb1134dd4b976ebc43f22f670ec05
+  src/polymarket_gamma/models/event.py:
+    id: c0bbb4def9e3
+    last_write_checksum: sha1:792563764c47447ad39bef1f27959c5399e827fe
+    pristine_git_object: cc0973e7a98bbf66387566acf70d2cc1a97674bf
+  src/polymarket_gamma/models/eventcreator.py:
+    id: 49d1c5461c58
+    last_write_checksum: sha1:f5c743fd4701e8e15f073f176a4a7d05f93153fe
+    pristine_git_object: a63e85ccde496c0ef5ce0e354db25e670fd8d534
+  src/polymarket_gamma/models/eventspagination.py:
+    id: d1ace696482f
+    last_write_checksum: sha1:893b9472e3276b803ca49080bcf35bd1687ec377
+    pristine_git_object: ebf4a92f5269a8297b7bffa8dd0086f263507ab6
+  src/polymarket_gamma/models/eventtweetcount.py:
+    id: 9dda3e503b8e
+    last_write_checksum: sha1:3b65366732b3087f5b5a24c3adae11d4a50ae52a
+    pristine_git_object: 296f9628e31c94bf8e39e9574aa7a115b6f006a4
+  src/polymarket_gamma/models/feeschedule.py:
+    id: ea006712ec94
+    last_write_checksum: sha1:b0f10e839831f43edcdfb6ca3a4dede85cf4e2ce
+    pristine_git_object: 1ecc1a916b0861e86e2737e0484f09139c6cff42
+  src/polymarket_gamma/models/getcommentsbyidop.py:
+    id: e1086f248805
+    last_write_checksum: sha1:a2a24ac4347db606104882dfb9e50f24223cbbae
+    pristine_git_object: 1e9e4dddf8fcf418576c6fad766afd32fb4371fc
+  src/polymarket_gamma/models/getcommentsbyuseraddressop.py:
+    id: 7a512e6fdd8c
+    last_write_checksum: sha1:29d129ffcac83ce39409569d1da4a034623f9c37
+    pristine_git_object: 1bfa26652a14217b3f91c091a6d6a8a0dc9436e0
+  src/polymarket_gamma/models/geteventbyslugop.py:
+    id: 9cdc1dada425
+    last_write_checksum: sha1:a89ff58650f4e93b018ab0aa421f867ee01dfd2f
+    pristine_git_object: 56dd8c4c8c18f1c8c4870d8b952c0fd0fee1c922
+  src/polymarket_gamma/models/geteventcommentscountop.py:
+    id: beca067518df
+    last_write_checksum: sha1:f9b895be91ae8b06e0a37ac3bc97261fa88e36b1
+    pristine_git_object: 8b50d9cf8383143ed1e14dab33ff6afa6906a42b
+  src/polymarket_gamma/models/geteventcreatorop.py:
+    id: 896a7f72e5d5
+    last_write_checksum: sha1:b0d9138827c70b36ecc171e26d25952cb031d79b
+    pristine_git_object: dc345d46005ee53d3d61c4b19759e03526e772b9
+  src/polymarket_gamma/models/geteventop.py:
+    id: 658daab2688a
+    last_write_checksum: sha1:f309465e98124949315ce6c8cba79e0dd5e433c0
+    pristine_git_object: 3d93dcdd7d25e21a4ef4fd996e19cf52a0622530
+  src/polymarket_gamma/models/geteventtagsop.py:
+    id: d74f43825679
+    last_write_checksum: sha1:bcb067fd21a9cb7e5b00565b9c6d5df0b8332a24
+    pristine_git_object: 5773577aa9485de4053dfa7575a886cd859a4c92
+  src/polymarket_gamma/models/geteventtweetcountop.py:
+    id: 139f5ebbf552
+    last_write_checksum: sha1:7065e5eb0b9e084ed1e3ac631634d66caa68635f
+    pristine_git_object: 3297b211bd61df47e980048f2af0cf3a37c623de
+  src/polymarket_gamma/models/getmarketbyslugop.py:
+    id: b4214f7e3cc0
+    last_write_checksum: sha1:5b7eb5c98d941cd92ed9a5ea7fff1a8d6a7437c8
+    pristine_git_object: be88cbc83d3807f947965a5b5077f40e8d33dd4e
+  src/polymarket_gamma/models/getmarketdescriptionop.py:
+    id: dff4f1788b9e
+    last_write_checksum: sha1:8d211ce009427b4a0a6f7c17554389a364145833
+    pristine_git_object: c28783fa36a55e0122bce901f122d8ac875b9461
+  src/polymarket_gamma/models/getmarketop.py:
+    id: 05fbe5645e5d
+    last_write_checksum: sha1:388418e78f8179aa3053406fc56b9b0067e356dc
+    pristine_git_object: ce7f9623c2753603e146b50a720afd6198a5563a
+  src/polymarket_gamma/models/getmarkettagsop.py:
+    id: 029544a0f343
+    last_write_checksum: sha1:4e3a453556046ee64c25720dffd4cf4b4c47e683
+    pristine_git_object: eb12b4589b94680bbc6edb51e395b551bd19c67e
+  src/polymarket_gamma/models/getpublicprofilebyuseraddressop.py:
+    id: 830665f86b4d
+    last_write_checksum: sha1:1784b60a301808cd03edeb12c01cd5820081d0cf
+    pristine_git_object: 8a821b12b83408d22938a2cb1c86a3ea13ff92f7
+  src/polymarket_gamma/models/getpublicprofileop.py:
+    id: a3782dba6553
+    last_write_checksum: sha1:d0db4cfb189f078ad90ab421abdbeb3e049c7df1
+    pristine_git_object: 3ae91113bf0074025dcb24c6f22ab04deb66df23
+  src/polymarket_gamma/models/getrelatedtagsbyidop.py:
+    id: 5724be8646ef
+    last_write_checksum: sha1:e716cc4bc98cf6ef0eef07e1242bb85eb11744d0
+    pristine_git_object: 07d25b80454b5fc9407d970309385731082b6af1
+  src/polymarket_gamma/models/getrelatedtagsbyslugop.py:
+    id: a1b2bbfee245
+    last_write_checksum: sha1:9139bf7ab8e53931725f9df6c7ccf6d2611fa299
+    pristine_git_object: 63e2f104a015affb46e207e776a0a89b154452a7
+  src/polymarket_gamma/models/getseriescommentscountop.py:
+    id: a2a31544b3eb
+    last_write_checksum: sha1:0f9ed254de1768e7ac21494a29d34b1c8a2885ec
+    pristine_git_object: 5d4790753fad4232b7e2ae569405626d5266df90
+  src/polymarket_gamma/models/getseriesop.py:
+    id: 0d8781032b52
+    last_write_checksum: sha1:6a379024fba06ef342a1cde402cf7b7fcffa96db
+    pristine_git_object: df9fd2ec1678d072ce15841219a045a5241edecd
+  src/polymarket_gamma/models/getseriessummarybyidop.py:
+    id: 0f25d4a99284
+    last_write_checksum: sha1:f27f895fd1f2eaef6e347b905e5d8e21f8412362
+    pristine_git_object: 5359a51ed8337a65fdc917800a35eed598c1b93d
+  src/polymarket_gamma/models/getseriessummarybyslugop.py:
+    id: b4fb8af7d41f
+    last_write_checksum: sha1:0083d0eeb8a1a5b23c9e588975e19902a769f5a3
+    pristine_git_object: 722415c3ab9b013d58b5b4f1dd788079b5ce5b15
+  src/polymarket_gamma/models/gettagbyslugop.py:
+    id: b7c165d19c5d
+    last_write_checksum: sha1:153ae1ea82c7ea630bbd6cdfc6d48c59f22fb22f
+    pristine_git_object: f8cdd657991942a5219f72f8a2625a104a080bbc
+  src/polymarket_gamma/models/gettagop.py:
+    id: 710b306e5d90
+    last_write_checksum: sha1:42b9d58df1d617a26c64d9700b178f1606e29185
+    pristine_git_object: 16f365e3a136ba2cfd1ef6dda2fa6cddd6ff3e16
+  src/polymarket_gamma/models/gettagsrelatedtoatagbyidop.py:
+    id: d5fda9f08603
+    last_write_checksum: sha1:69663878c54c7b1a0400d1d8b732b89d06997989
+    pristine_git_object: 9b89a4208e0d9d19c1f54a25e2fd9afa8e0bfa45
+  src/polymarket_gamma/models/gettagsrelatedtoatagbyslugop.py:
+    id: e5f845a86558
+    last_write_checksum: sha1:6b93032efd2b7359c53b194b57b2aa199f05bd63
+    pristine_git_object: e2d111c8287da14b371c9b58002020aab039d505
+  src/polymarket_gamma/models/getteamop.py:
+    id: 974a9e7c60a1
+    last_write_checksum: sha1:f6640b1dee84d29ceb61ed2cf14cb80164baeec2
+    pristine_git_object: 95de2263fc8c4e227af0419f1773e9059f6254ed
+  src/polymarket_gamma/models/imageoptimization.py:
+    id: 1daaa8f2b0be
+    last_write_checksum: sha1:420208af3cdb58719ee6c16c5390fbad56363384
+    pristine_git_object: 7e5a3e77f4dc698321d374c1fdc637e7a09c1dd6
+  src/polymarket_gamma/models/keyseteventsresponse.py:
+    id: 813638f51ae4
+    last_write_checksum: sha1:1087102acc497c352936907b71e97944f1dd9bf3
+    pristine_git_object: 2c0168dffe87bd2cdf5e6013300734400237bb64
+  src/polymarket_gamma/models/keysetmarketsresponse.py:
+    id: b0ca59f84510
+    last_write_checksum: sha1:f5bdbc20ec12e668911fea1f457be4a85b85a710
+    pristine_git_object: 4b6fee3e477cacdb0ddd56fd56b500a41cf59703
+  src/polymarket_gamma/models/listcommentsop.py:
+    id: d7b029e20fe1
+    last_write_checksum: sha1:eb42eda63081d397186938b46054c0c0ea0556d8
+    pristine_git_object: fd5ec4b0d8a770926f15a82d76db4b255a12f96b
+  src/polymarket_gamma/models/listeventcreatorsop.py:
+    id: ebc635bc8ac3
+    last_write_checksum: sha1:5baa4db08a4790170615c48653cc5e149a498e0c
+    pristine_git_object: 8061099b1b3cca7618bfd06d95b2af6830a59663
+  src/polymarket_gamma/models/listeventskeysetop.py:
+    id: 5c002b2bfc22
+    last_write_checksum: sha1:d2924f8b7693005ac717eefeac10e6f46426d272
+    pristine_git_object: d62a49717157ace6b0184ed5a4646b560e7f90f7
+  src/polymarket_gamma/models/listeventsop.py:
+    id: 29cbb7559a31
+    last_write_checksum: sha1:4c2052a05764f51cc82832af0da65eaa08f2add9
+    pristine_git_object: 71c9d574b941621dd77396d0f20598208507325c
+  src/polymarket_gamma/models/listeventspaginationop.py:
+    id: 527ccea73ced
+    last_write_checksum: sha1:4d09d5419f486388c1e514ffbb8d7ad55cc20ce4
+    pristine_git_object: b280fc4d6b48af96a687a67b0651c7ffaa15a3f6
+  src/polymarket_gamma/models/listmarketskeysetop.py:
+    id: 5cccd196e49f
+    last_write_checksum: sha1:90469e8ad12d9c4b85b932d9f919bb55a1b17012
+    pristine_git_object: 19b275f56d34534edd2d0ae63160ca3273691ba2
+  src/polymarket_gamma/models/listmarketsop.py:
+    id: a596d0f4c98a
+    last_write_checksum: sha1:396c5a921fad98cc2cdd895a6e995060cbbf0633
+    pristine_git_object: 89b46a64897f525a4092a7758de0e62f90e7d6e8
+  src/polymarket_gamma/models/listseriesop.py:
+    id: aa741c91f18a
+    last_write_checksum: sha1:d24ae4f94b324de294e164b8c8b54c775edf9655
+    pristine_git_object: e2c96834abad44ea236e1f290ef3f8d92bf63463
+  src/polymarket_gamma/models/listsporteventsresultsop.py:
+    id: 2e6bca9e2bd8
+    last_write_checksum: sha1:617d54afc55319a8ed26ec768a7d46f319d53596
+    pristine_git_object: d7dd8be2e07513e31fa1a179e52ff1392ae14511
+  src/polymarket_gamma/models/listtagsop.py:
+    id: b7e08ddc7753
+    last_write_checksum: sha1:e080a5e1e6dfafa6cd644408dd6a08e1bb89eaae
+    pristine_git_object: c3a816b0c2997738577f378cb406805717b1b252
+  src/polymarket_gamma/models/listteamsop.py:
+    id: 29adf75fb8c2
+    last_write_checksum: sha1:979062ae96c60b006c3a2fcb4e8ddb8b1faca9b8
+    pristine_git_object: eeda98a6699027ed196a08e91ade90a978a28ad7
+  src/polymarket_gamma/models/market.py:
+    id: 9040b9ef3197
+    last_write_checksum: sha1:6bb62079e3457b677c84e033294e1c503de50df7
+    pristine_git_object: 58e16c6818cfe2bf2658aa728eebb8e7d62640ec
+  src/polymarket_gamma/models/marketdescription.py:
+    id: e32ccb375a23
+    last_write_checksum: sha1:e006f3f4f2111a2bcaea84770eaac30925d5a9d9
+    pristine_git_object: a4b43884b1b56d88c5655e6eecd0a5bed27992e8
+  src/polymarket_gamma/models/marketsinformationbody.py:
+    id: 66872ac76e14
+    last_write_checksum: sha1:40c33ba28c273447f7cf48f9b38928e3e6784bb9
+    pristine_git_object: d6fe45567b81dcebf52a9a86ccf8bfe0c828d400
+  src/polymarket_gamma/models/pagination.py:
+    id: a4d86bad9eb7
+    last_write_checksum: sha1:2073eab01997ebc4b36a7942d0d43fb0bdc69d59
+    pristine_git_object: 674c2e0ebb94f956aa03349c5928fba60fef4b01
+  src/polymarket_gamma/models/profile.py:
+    id: a110c1337e94
+    last_write_checksum: sha1:7a54d0e0a4d8c98e0017cbaf2fa5651229339902
+    pristine_git_object: b2f0ea5ef2728092cc527be0407e4e326b5d4deb
+  src/polymarket_gamma/models/publicprofileresponse.py:
+    id: 1925b9ae95ed
+    last_write_checksum: sha1:f8b6f872fdcd2eecb833be282344ce17301fbb87
+    pristine_git_object: ef8e53a989a395e7791c0765037276e3f63f3890
+  src/polymarket_gamma/models/publicprofileuser.py:
+    id: 48a553273f44
+    last_write_checksum: sha1:c9ae70459f13c1e9f82dc5edd612add129c5665c
+    pristine_git_object: 20ec76255b5117f5bc74dab9fc38666d3112c9e3
+  src/polymarket_gamma/models/publicsearchop.py:
+    id: cbbdee5bcfb1
+    last_write_checksum: sha1:3cd986c5df2ed2dea3320d28f496ff40269776aa
+    pristine_git_object: 25f1b59beff2ac019b6e2397dc495f2d676354ba
+  src/polymarket_gamma/models/reaction.py:
+    id: e0c754f43b8f
+    last_write_checksum: sha1:d8611ee3a2402024056237dbcdeacf0213fb021d
+    pristine_git_object: f3695bbd9c37e24f8b232332badb78c8a0a4c718
+  src/polymarket_gamma/models/relatedtag.py:
+    id: b1e85b21ddf1
+    last_write_checksum: sha1:4589d152a8df47dd57b9ccaaa0213d3d25c47028
+    pristine_git_object: 452b85d49b69a9d1cda8d215d8616ad9deabdee0
+  src/polymarket_gamma/models/search.py:
+    id: 12f09608ba3f
+    last_write_checksum: sha1:76a39502bd86e2d1c38e63c220b42fee560376b2
+    pristine_git_object: d5749479075cf25ec25063ec3f18435381ceb6de
+  src/polymarket_gamma/models/searchtag.py:
+    id: 637cb950db21
+    last_write_checksum: sha1:72904e730585e3339b57b2d8084733b6743ff51d
+    pristine_git_object: f7a4642150f77de1ffb4fd73d58cb53802074116
+  src/polymarket_gamma/models/series.py:
+    id: 3ae112734c1d
+    last_write_checksum: sha1:6a20d89aa7b4e996fb26876f2961adbebc8d53ec
+    pristine_git_object: 4f5b8110a3adb8b1b159661a8cf4778b60b90102
+  src/polymarket_gamma/models/seriessummary.py:
+    id: 5124774dde75
+    last_write_checksum: sha1:64d5cab4c346c274d99156b2627ccfd83dcd04a7
+    pristine_git_object: f08616e8be8ad02ec418679517d0dade218419ca
+  src/polymarket_gamma/models/sportsmarkettypesresponse.py:
+    id: 4f3d0e5c8c4f
+    last_write_checksum: sha1:6a75c8794aece78e93d6a1a09728ad616eacbef4
+    pristine_git_object: ace064f17f206e7671f1601f8a083d2e0b68745c
+  src/polymarket_gamma/models/sportsmetadata.py:
+    id: 78146c417645
+    last_write_checksum: sha1:826e66079d1bcda84d8684327952491770cf3468
+    pristine_git_object: c9c5f73ba12d91210e2b5884d58839930f0662c7
+  src/polymarket_gamma/models/tag.py:
+    id: 6042d8349614
+    last_write_checksum: sha1:ed4cdc1d25d21516b39dbe9f78cb351612833c67
+    pristine_git_object: 254cc796ae5b7c763f26ac8b1a886fb036a0f2c1
+  src/polymarket_gamma/models/team.py:
+    id: 9cccb819a5ec
+    last_write_checksum: sha1:83e06200cf5043d7b70f7e55a1d302083f746a89
+    pristine_git_object: 76726bb6613fd3aa9cb773e60d742c23ce082ee9
+  src/polymarket_gamma/models/template.py:
+    id: 38ebe51b4f9a
+    last_write_checksum: sha1:99f7576a7de10c780cc1544923e695802c57885f
+    pristine_git_object: 36dc658bcbc82fc320a98cdbcab59aba2c5e0921
+  src/polymarket_gamma/profiles.py:
+    id: 24a7d311cb98
+    last_write_checksum: sha1:cf2185d957b96d0599e698eccac1d6447202e60d
+    pristine_git_object: de952dbb7dc4251ffab0655eb3856e338be030ee
+  src/polymarket_gamma/py.typed:
+    id: a746d67f0c5d
+    last_write_checksum: sha1:8efc425ffe830805ffcc0f3055871bdcdc542c60
+    pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
+  src/polymarket_gamma/sdk.py:
+    id: 7c2404f22911
+    last_write_checksum: sha1:1382efd921ca09d26f5bc0d306fa072ba8d56da8
+    pristine_git_object: e83903e70b154b6f00dc65748ff31b9e75fcfee4
+  src/polymarket_gamma/sdkconfiguration.py:
+    id: b790d4eb0ea7
+    last_write_checksum: sha1:4e17c916308446aaaf0878bfa32eb220131b18f3
+    pristine_git_object: 24b2eb7ed0318a864a2dc8d7f658666499fdedc7
+  src/polymarket_gamma/search_sdk.py:
+    id: 9b1ac97ddc10
+    last_write_checksum: sha1:7bf7a618f2689a4f2a315804d65c02875b920f3a
+    pristine_git_object: 137aa5c995710598156cf364aa9c9a2e57f6c645
+  src/polymarket_gamma/series_sdk.py:
+    id: 3da2f33f6e90
+    last_write_checksum: sha1:789fb1fecefae38357b4bffab0d7e94baacf2403
+    pristine_git_object: c816d8a53c07775489d0a3574741f27c684bfaed
+  src/polymarket_gamma/sports.py:
+    id: efd17600858e
+    last_write_checksum: sha1:f72a82aa106f6efbb58053482c4cf54c2a820af1
+    pristine_git_object: e8c70e06927cfedefc73cc8677f29624ab0e71c4
+  src/polymarket_gamma/tags.py:
+    id: 913806d3d878
+    last_write_checksum: sha1:f821958423aa833081aa4b2b2129971ce28eee91
+    pristine_git_object: ddb5584158756dd7dad29cb0e48dc410daef3741
+  src/polymarket_gamma/types/__init__.py:
+    id: 1e1d0acafecb
+    last_write_checksum: sha1:140ebdd01a46f92ffc710c52c958c4eba3cf68ed
+    pristine_git_object: fc76fe0c5505e29859b5d2bb707d48fd27661b8c
+  src/polymarket_gamma/types/basemodel.py:
+    id: dd37fbadbbe7
+    last_write_checksum: sha1:10d84aedeb9d35edfdadf2c3020caa1d24d8b584
+    pristine_git_object: a9a640a1a7048736383f96c67c6290c86bf536ee
+  src/polymarket_gamma/utils/__init__.py:
+    id: bf5e51f8c4cc
+    last_write_checksum: sha1:1970816f2234ecb8785798240b0edced961de971
+    pristine_git_object: 0498cb8dabf249b39609f81fb10cddc30f1b78b5
+  src/polymarket_gamma/utils/annotations.py:
+    id: f640ada8f59a
+    last_write_checksum: sha1:a4824ad65f730303e4e1e3ec1febf87b4eb46dbc
+    pristine_git_object: 12e0aa4f1151bb52474cc02e88397329b90703f6
+  src/polymarket_gamma/utils/datetimes.py:
+    id: d85cf37e52b7
+    last_write_checksum: sha1:c721e4123000e7dc61ec52b28a739439d9e17341
+    pristine_git_object: a6c52cd61bbe2d459046c940ce5e8c469f2f0664
+  src/polymarket_gamma/utils/dynamic_imports.py:
+    id: 385c8e31bc23
+    last_write_checksum: sha1:a1940c63feb8eddfd8026de53384baf5056d5dcc
+    pristine_git_object: 673edf82a97d0fea7295625d3e092ea369a36b79
+  src/polymarket_gamma/utils/enums.py:
+    id: d7896c47142a
+    last_write_checksum: sha1:bc8c3c1285ae09ba8a094ee5c3d9c7f41fa1284d
+    pristine_git_object: 3324e1bc2668c54c4d5f5a1a845675319757a828
+  src/polymarket_gamma/utils/eventstreaming.py:
+    id: 403c13ae48d9
+    last_write_checksum: sha1:620d78a8b4e3b854e08d136e02e40a01a786bd70
+    pristine_git_object: 3bdcd6d3d4fc772cb7f5fca8685dcdc8c85e13e8
+  src/polymarket_gamma/utils/forms.py:
+    id: ec876632bc98
+    last_write_checksum: sha1:0ca31459b99f761fcc6d0557a0a38daac4ad50f4
+    pristine_git_object: 1e550bd5c2c35d977ddc10f49d77c23cb12c158d
+  src/polymarket_gamma/utils/headers.py:
+    id: 9f65d4492f13
+    last_write_checksum: sha1:7c6df233ee006332b566a8afa9ce9a245941d935
+    pristine_git_object: 37864cbbbc40d1a47112bbfdd3ba79568fc8818a
+  src/polymarket_gamma/utils/logger.py:
+    id: 36c990f54539
+    last_write_checksum: sha1:7a554334fedc894f9afaeed715c537545a137aad
+    pristine_git_object: 683d23b7197221ca2cc85b4edc00d6b6bfc4b3f4
+  src/polymarket_gamma/utils/metadata.py:
+    id: a7ec22d837a9
+    last_write_checksum: sha1:e703e5cbb5255144aacf86898d1420529afaaff8
+    pristine_git_object: 5abddd588837ac297050ca3b543627faadb350a9
+  src/polymarket_gamma/utils/queryparams.py:
+    id: 31f6bfeceac8
+    last_write_checksum: sha1:b94c3f314fd3da0d1d215afc2731f48748e2aa59
+    pristine_git_object: c04e0db82b68eca041f2cb2614d748fbac80fd41
+  src/polymarket_gamma/utils/requestbodies.py:
+    id: bbab2016e046
+    last_write_checksum: sha1:41e2d2d2d3ecc394c8122ca4d4b85e1c3e03f054
+    pristine_git_object: 1de32b6d26f46590232f398fdba6ce0072f1659c
+  src/polymarket_gamma/utils/retries.py:
+    id: 026da2845105
+    last_write_checksum: sha1:471372f5c5d1dd5583239c9cf3c75f1b636e5d87
+    pristine_git_object: af07d4e941007af4213c5ec9047ef8a2fca04e5e
+  src/polymarket_gamma/utils/security.py:
+    id: d27d8a6d11f8
+    last_write_checksum: sha1:c11eef495b6aaa249178c24c796940cc540b7a00
+    pristine_git_object: 42d8d78e9981eed7507670014d99588e27ab325a
+  src/polymarket_gamma/utils/serializers.py:
+    id: 8f6e5c5bdcc3
+    last_write_checksum: sha1:61009f2e4ef6613a1a5af813fe020373dae5a492
+    pristine_git_object: d2149f8b909cb96628db140ac3cddb1b1e981367
+  src/polymarket_gamma/utils/unmarshal_json_response.py:
+    id: 3c1635c9edd0
+    last_write_checksum: sha1:4c8229e1406581b532fd1c57bac8844d1b3e0454
+    pristine_git_object: c2c97ef0919d310e04401f965b9af66d0a533522
+  src/polymarket_gamma/utils/url.py:
+    id: 7b33916645de
+    last_write_checksum: sha1:6479961baa90432ca25626f8e40a7bbc32e73b41
+    pristine_git_object: c78ccbae426ce6d385709d97ce0b1c2813ea2418
+  src/polymarket_gamma/utils/values.py:
+    id: 7f6f1ac29dc4
+    last_write_checksum: sha1:acaa178a7c41ddd000f58cc691e4632d925b2553
+    pristine_git_object: dae01a44384ac3bc13ae07453a053bf6c898ebe3
+examples:
+  getGammaStatus:
+    speakeasy-default-get-gamma-status:
+      responses:
+        "200":
+          text/plain: "<value>"
+  listTeams:
+    speakeasy-default-list-teams:
+      responses:
+        "200":
+          application/json: [{}]
+  getTeam:
+    speakeasy-default-get-team:
+      parameters:
+        path:
+          id: 549981
+      responses:
+        "200":
+          application/json: {}
+  listSportEventsResults:
+    speakeasy-default-list-sport-events-results:
+      responses:
+        "200":
+          application/json: [{}]
+  getSportsMetadata:
+    speakeasy-default-get-sports-metadata:
+      responses:
+        "200":
+          application/json: [{}]
+  getSportsMarketTypes:
+    speakeasy-default-get-sports-market-types:
+      responses:
+        "200":
+          application/json: {}
+  listTags:
+    speakeasy-default-list-tags:
+      responses:
+        "200":
+          application/json: [{}]
+  getTag:
+    speakeasy-default-get-tag:
+      parameters:
+        path:
+          id: 26641
+      responses:
+        "200":
+          application/json: {}
+  getTagBySlug:
+    speakeasy-default-get-tag-by-slug:
+      parameters:
+        path:
+          slug: "<value>"
+      responses:
+        "200":
+          application/json: {}
+  getRelatedTagsById:
+    speakeasy-default-get-related-tags-by-id:
+      parameters:
+        path:
+          id: 893357
+      responses:
+        "200":
+          application/json: [{}]
+  getRelatedTagsBySlug:
+    speakeasy-default-get-related-tags-by-slug:
+      parameters:
+        path:
+          slug: "<value>"
+      responses:
+        "200":
+          application/json: [{}]
+  getTagsRelatedToATagById:
+    speakeasy-default-get-tags-related-to-A-tag-by-id:
+      parameters:
+        path:
+          id: 781430
+      responses:
+        "200":
+          application/json: [{}]
+  getTagsRelatedToATagBySlug:
+    speakeasy-default-get-tags-related-to-A-tag-by-slug:
+      parameters:
+        path:
+          slug: "<value>"
+      responses:
+        "200":
+          application/json: [{}]
+  getEventTags:
+    speakeasy-default-get-event-tags:
+      parameters:
+        path:
+          id: 813048
+      responses:
+        "200":
+          application/json: [{}]
+  getMarketTags:
+    speakeasy-default-get-market-tags:
+      parameters:
+        path:
+          id: 147419
+      responses:
+        "200":
+          application/json: [{}]
+  listEvents:
+    speakeasy-default-list-events:
+      responses:
+        "200":
+          application/json: [{}]
+  listEventsPagination:
+    speakeasy-default-list-events-pagination:
+      responses:
+        "200":
+          application/json: {}
+  getEvent:
+    speakeasy-default-get-event:
+      parameters:
+        path:
+          id: 50772
+      responses:
+        "200":
+          application/json: {}
+  getEventTweetCount:
+    speakeasy-default-get-event-tweet-count:
+      parameters:
+        path:
+          id: 253502
+      responses:
+        "200":
+          application/json: {}
+  getEventCommentsCount:
+    speakeasy-default-get-event-comments-count:
+      parameters:
+        path:
+          id: 977661
+      responses:
+        "200":
+          application/json: {}
+  getEventBySlug:
+    speakeasy-default-get-event-by-slug:
+      parameters:
+        path:
+          slug: "<value>"
+      responses:
+        "200":
+          application/json: {}
+  listEventCreators:
+    speakeasy-default-list-event-creators:
+      responses:
+        "200":
+          application/json: [{}]
+  getEventCreator:
+    speakeasy-default-get-event-creator:
+      parameters:
+        path:
+          id: 614029
+      responses:
+        "200":
+          application/json: {}
+  listEventsKeyset:
+    speakeasy-default-list-events-keyset:
+      parameters:
+        query:
+          limit: 20
+          ascending: true
+      responses:
+        "200":
+          application/json: {}
+        "422":
+          application/json: {"type": "validation error", "error": "offset is not allowed on keyset endpoints"}
+        "500":
+          application/json: {"type": "internal error", "error": "cannot get the information"}
+        "503":
+          application/json: {"type": "service unavailable", "error": "keyset pagination is not configured"}
+  getSeriesCommentsCount:
+    speakeasy-default-get-series-comments-count:
+      parameters:
+        path:
+          id: 888911
+      responses:
+        "200":
+          application/json: {}
+  listComments:
+    speakeasy-default-list-comments:
+      responses:
+        "200":
+          application/json: [{}]
+  getCommentsById:
+    speakeasy-default-get-comments-by-id:
+      parameters:
+        path:
+          id: 976559
+      responses:
+        "200":
+          application/json: [{}]
+  getCommentsByUserAddress:
+    speakeasy-default-get-comments-by-user-address:
+      parameters:
+        path:
+          user_address: "<value>"
+      responses:
+        "200":
+          application/json: [{}]
+  listMarkets:
+    speakeasy-default-list-markets:
+      parameters:
+        query:
+          closed: false
+      responses:
+        "200":
+          application/json: [{}]
+  getMarket:
+    speakeasy-default-get-market:
+      parameters:
+        path:
+          id: 625194
+      responses:
+        "200":
+          application/json: {}
+  getMarketDescription:
+    speakeasy-default-get-market-description:
+      parameters:
+        path:
+          id: 300475
+      responses:
+        "200":
+          application/json: {}
+  getMarketBySlug:
+    speakeasy-default-get-market-by-slug:
+      parameters:
+        path:
+          slug: "<value>"
+      responses:
+        "200":
+          application/json: {}
+  getMarketsInformation:
+    speakeasy-default-get-markets-information:
+      requestBody:
+        application/json: {}
+      responses:
+        "200":
+          application/json: [{}]
+  getAbridgedMarkets:
+    speakeasy-default-get-abridged-markets:
+      requestBody:
+        application/json: {}
+      responses:
+        "200":
+          application/json: [{}]
+  listMarketsKeyset:
+    speakeasy-default-list-markets-keyset:
+      parameters:
+        query:
+          limit: 20
+          ascending: true
+          closed: false
+      responses:
+        "200":
+          application/json: {}
+        "422":
+          application/json: {"type": "validation error", "error": "offset is not allowed on keyset endpoints"}
+        "500":
+          application/json: {"type": "internal error", "error": "cannot get the information"}
+        "503":
+          application/json: {"type": "service unavailable", "error": "keyset pagination is not configured"}
+  listSeries:
+    speakeasy-default-list-series:
+      responses:
+        "200":
+          application/json: [{}]
+  getSeries:
+    speakeasy-default-get-series:
+      parameters:
+        path:
+          id: 57215
+      responses:
+        "200":
+          application/json: {}
+  getSeriesSummaryById:
+    speakeasy-default-get-series-summary-by-id:
+      parameters:
+        path:
+          id: 776724
+      responses:
+        "200":
+          application/json: {}
+  getSeriesSummaryBySlug:
+    speakeasy-default-get-series-summary-by-slug:
+      parameters:
+        path:
+          slug: "<value>"
+      responses:
+        "200":
+          application/json: {}
+  getPublicProfile:
+    speakeasy-default-get-public-profile:
+      parameters:
+        query:
+          address: "0x7c3db723f1d4d8cb9c550095203b686cb11e5c6b"
+      responses:
+        "200":
+          application/json: {}
+        "400":
+          application/json: {}
+  getPublicProfileByUserAddress:
+    speakeasy-default-get-public-profile-by-user-address:
+      parameters:
+        path:
+          user_address: "<value>"
+      responses:
+        "200":
+          application/json: {}
+  publicSearch:
+    speakeasy-default-public-search:
+      parameters:
+        query:
+          q: "<value>"
+      responses:
+        "200":
+          application/json: {}
+examplesVersion: 1.0.2

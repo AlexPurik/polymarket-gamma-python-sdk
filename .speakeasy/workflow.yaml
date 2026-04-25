@@ -1,0 +1,19 @@
+workflowVersion: 1.0.0
+speakeasyVersion: latest
+sources:
+    Markets API:
+        inputs:
+            - location: https://docs.polymarket.com/api-spec/gamma-openapi.yaml
+        output: .speakeasy/out.openapi.yaml
+        registry:
+            location: registry.speakeasyapi.dev/purevenue/my-workspace/markets-api
+targets:
+    polymarket-gamma:
+        target: python
+        source: Markets API
+        codeSamples:
+            registry:
+                location: registry.speakeasyapi.dev/purevenue/my-workspace/markets-api-python-code-samples
+            labelOverride:
+                fixedValue: Python (SDK)
+            blocking: false

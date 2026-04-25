@@ -1,0 +1,10 @@
+# GetRelatedTagsBySlugRequest
+
+
+## Fields
+
+| Field                                                                                  | Type                                                                                   | Required                                                                               | Description                                                                            |
+| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| `slug`                                                                                 | *str*                                                                                  | :heavy_check_mark:                                                                     | N/A                                                                                    |
+| `omit_empty`                                                                           | *Optional[bool]*                                                                       | :heavy_minus_sign:                                                                     | N/A                                                                                    |
+| `status`                                                                               | [Optional[models.GetRelatedTagsBySlugStatus]](../models/getrelatedtagsbyslugstatus.md) | :heavy_minus_sign:                                                                     | N/A                                                                                    |

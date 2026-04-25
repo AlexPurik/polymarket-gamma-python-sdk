@@ -1,0 +1,15 @@
+# ListCommentsRequest
+
+
+## Fields
+
+| Field                                                              | Type                                                               | Required                                                           | Description                                                        |
+| ------------------------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------ |
+| `limit`                                                            | *Optional[int]*                                                    | :heavy_minus_sign:                                                 | N/A                                                                |
+| `offset`                                                           | *Optional[int]*                                                    | :heavy_minus_sign:                                                 | N/A                                                                |
+| `order`                                                            | *Optional[str]*                                                    | :heavy_minus_sign:                                                 | Comma-separated list of fields to order by                         |
+| `ascending`                                                        | *Optional[bool]*                                                   | :heavy_minus_sign:                                                 | N/A                                                                |
+| `parent_entity_type`                                               | [Optional[models.ParentEntityType]](../models/parententitytype.md) | :heavy_minus_sign:                                                 | N/A                                                                |
+| `parent_entity_id`                                                 | *Optional[int]*                                                    | :heavy_minus_sign:                                                 | N/A                                                                |
+| `get_positions`                                                    | *Optional[bool]*                                                   | :heavy_minus_sign:                                                 | N/A                                                                |
+| `holders_only`                                                     | *Optional[bool]*                                                   | :heavy_minus_sign:                                                 | N/A                                                                |

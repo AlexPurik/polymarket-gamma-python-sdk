@@ -1,0 +1,17 @@
+# PublicProfileResponse
+
+
+## Fields
+
+| Field                                                                | Type                                                                 | Required                                                             | Description                                                          |
+| -------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| `created_at`                                                         | [date](https://docs.python.org/3/library/datetime.html#date-objects) | :heavy_minus_sign:                                                   | ISO 8601 timestamp of when the profile was created                   |
+| `proxy_wallet`                                                       | *OptionalNullable[str]*                                              | :heavy_minus_sign:                                                   | The proxy wallet address                                             |
+| `profile_image`                                                      | *OptionalNullable[str]*                                              | :heavy_minus_sign:                                                   | URL to the profile image                                             |
+| `display_username_public`                                            | *OptionalNullable[bool]*                                             | :heavy_minus_sign:                                                   | Whether the username is displayed publicly                           |
+| `bio`                                                                | *OptionalNullable[str]*                                              | :heavy_minus_sign:                                                   | Profile bio                                                          |
+| `pseudonym`                                                          | *OptionalNullable[str]*                                              | :heavy_minus_sign:                                                   | Auto-generated pseudonym                                             |
+| `name`                                                               | *OptionalNullable[str]*                                              | :heavy_minus_sign:                                                   | User-chosen display name                                             |
+| `users`                                                              | List[[models.PublicProfileUser](../models/publicprofileuser.md)]     | :heavy_minus_sign:                                                   | Array of associated user objects                                     |
+| `x_username`                                                         | *OptionalNullable[str]*                                              | :heavy_minus_sign:                                                   | X (Twitter) username                                                 |
+| `verified_badge`                                                     | *OptionalNullable[bool]*                                             | :heavy_minus_sign:                                                   | Whether the profile has a verified badge                             |

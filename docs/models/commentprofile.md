@@ -1,0 +1,18 @@
+# CommentProfile
+
+
+## Fields
+
+| Field                                                                | Type                                                                 | Required                                                             | Description                                                          |
+| -------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| `name`                                                               | *OptionalNullable[str]*                                              | :heavy_minus_sign:                                                   | N/A                                                                  |
+| `pseudonym`                                                          | *OptionalNullable[str]*                                              | :heavy_minus_sign:                                                   | N/A                                                                  |
+| `display_username_public`                                            | *OptionalNullable[bool]*                                             | :heavy_minus_sign:                                                   | N/A                                                                  |
+| `bio`                                                                | *OptionalNullable[str]*                                              | :heavy_minus_sign:                                                   | N/A                                                                  |
+| `is_mod`                                                             | *OptionalNullable[bool]*                                             | :heavy_minus_sign:                                                   | N/A                                                                  |
+| `is_creator`                                                         | *OptionalNullable[bool]*                                             | :heavy_minus_sign:                                                   | N/A                                                                  |
+| `proxy_wallet`                                                       | *OptionalNullable[str]*                                              | :heavy_minus_sign:                                                   | N/A                                                                  |
+| `base_address`                                                       | *OptionalNullable[str]*                                              | :heavy_minus_sign:                                                   | N/A                                                                  |
+| `profile_image`                                                      | *OptionalNullable[str]*                                              | :heavy_minus_sign:                                                   | N/A                                                                  |
+| `profile_image_optimized`                                            | [Optional[models.ImageOptimization]](../models/imageoptimization.md) | :heavy_minus_sign:                                                   | N/A                                                                  |
+| `positions`                                                          | List[[models.CommentPosition](../models/commentposition.md)]         | :heavy_minus_sign:                                                   | N/A                                                                  |
